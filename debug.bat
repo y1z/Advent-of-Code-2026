@@ -1,1 +1,1 @@
-odin run -debug .
+odin run -debug -o:minimal .
