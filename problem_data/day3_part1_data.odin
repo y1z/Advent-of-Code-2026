@@ -80,3 +80,9 @@ ANSWERS_FOR_TEST_CASES :: [?]int {
     2,2,2,2,
     5,30,
 }
+
+
+GridNodeType :: enum u8 {
+    empty = 0,
+    tree = 1,
+}
